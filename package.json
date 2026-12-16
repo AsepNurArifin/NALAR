@@ -1,0 +1,15 @@
+{
+  "name": "nalar-workspace",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Nalar - antarmuka web untuk OpenCode lokal",
+  "scripts": {
+    "dev": "npm --prefix web run dev",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix web run start",
+    "typecheck": "npm --prefix web run typecheck && npm --prefix helper run typecheck",
+    "test": "npm --prefix web run test && npm --prefix helper run test",
+    "helper:build": "npm --prefix helper run build",
+    "helper:link": "npm --prefix helper link"
+  }
+}
