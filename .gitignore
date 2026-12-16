@@ -28,5 +28,9 @@ npm-debug.log*
 .vercel
 .SourceSessions/
 
-# workspace lokal Nalar (jangan pernah di-commit)
-Nalar/
+# workspace lokal Nalar di akar repo (jangan pernah di-commit)
+# Gunakan "/Nalar/" agar folder web/components/nalar tidak ikut terabaikan.
+/Nalar/
+
+# Pix Agent
+.pi/
